@@ -11,10 +11,10 @@ I am currently a **Research Scientist** at the School of Computing and Informati
 
 ## 📝 Selected Publications {#publications}
 
-<span class="publication-legend">(<sup class="author-note">#</sup> Equal contribution, &nbsp;<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup> Corresponding author)</span>
+<span class="publication-legend">(<sup class="author-note">†</sup> Equal contribution, &nbsp;<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup> Corresponding author)</span>
 
 1. **\[ICSE'27, CCF-A\]** **Seed Patches to CodeQL Queries: Compositional Synthesis with Proof-of-Concept Validation**<br>
-    Weigang He<sup class="author-note">\#</sup>, Xiao Cheng<sup class="author-note">\#</sup>, **Shuangxiang Kan**<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup>, Wei Li, Xingrui Yu, Ivor Tsang, Yulei Sui.<br>
+    Weigang He<sup class="author-note">†</sup>, Xiao Cheng<sup class="author-note">†</sup>, **Shuangxiang Kan**<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup>, Wei Li, Xingrui Yu, Ivor Tsang, Yulei Sui.<br>
     International Conference on Software Engineering (ICSE), 2027.
 
 2. **\[ICSE'26, CCF-A\]** **SpecGuru: Hierarchical LLM-Driven API Points-to Specification Generation with Self-Validation**<br>
@@ -43,7 +43,8 @@ I am currently a **Research Scientist** at the School of Computing and Informati
 
 8. **\[ICSE'25, CCF-A\]** **Interactive Cross-Language Pointer Analysis for Resolving Native Code in Java Programs**<br>
     Chenxi Zhang, Yufei Liang, Tian Tan, Chang Xu, **Shuangxiang Kan**, Yulei Sui, and Yue Li.<br>
-    IEEE/ACM 47th International Conference on Software Engineering (ICSE), 2025. **(Distinguished Paper Award 🏆)**
+    IEEE/ACM 47th International Conference on Software Engineering (ICSE), 2025.<br>
+    <span class="paper-award">Distinguished Paper Award 🏆</span>
 
 9. **\[TSE'24, CCF-A\]** **Cross-Language Taint Analysis: Generating Caller-Sensitive Native Code Specification for Java**<br>
     **Shuangxiang Kan**, Yuhao Gao, Zexin Zhong, and Yulei Sui.<br>
