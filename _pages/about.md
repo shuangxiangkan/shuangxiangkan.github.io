@@ -17,40 +17,44 @@ I am currently a **Research Scientist** at the School of Computing and Informati
     Weigang He<sup class="author-note">†</sup>, Xiao Cheng<sup class="author-note">†</sup>, **Shuangxiang Kan**<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup>, Wei Li, Xingrui Yu, Ivor Tsang, Yulei Sui.<br>
     International Conference on Software Engineering (ICSE), 2027.
 
-2. **\[ICSE'26, CCF-A\]** **SpecGuru: Hierarchical LLM-Driven API Points-to Specification Generation with Self-Validation**<br>
+2. **\[TC'26, CCF-A\]** **Graph Neural Network-Based Fault Diagnosis in Data Center Networks**<br>
+    Kejie Hua<sup class="author-note">†</sup>, Xueli Sun, **Shuangxiang Kan**<sup class="author-note">†</sup>, Junyi Xu, Jin Qi, Jianxi Fan.<br>
+    IEEE Transactions on Computers (TC), 2026.
+
+3. **\[ICSE'26, CCF-A\]** **SpecGuru: Hierarchical LLM-Driven API Points-to Specification Generation with Self-Validation**<br>
     **Shuangxiang Kan**, Yuekang Li, Xiao Cheng, Yulei Sui.<br>
     International Conference on Software Engineering (ICSE), 2026.
 
-3. **\[NDSS'26, CCF-A\]** **MUTATO: Enhancing Fuzz Drivers with Adaptive API Option Mutation**<br>
+4. **\[NDSS'26, CCF-A\]** **MUTATO: Enhancing Fuzz Drivers with Adaptive API Option Mutation**<br>
     **Shuangxiang Kan**, Xiao Cheng, Yuekang Li.<br>
     Network and Distributed System Security Symposium (NDSS), 2026.
 
-4. **\[ToN'26, CCF-A\]** **A Graph Neural Network Approach for Hybrid Node-Edge Fault Diagnosis in Interconnection Networks under the HPMC\* Model**<br>
+5. **\[ToN'26, CCF-A\]** **A Graph Neural Network Approach for Hybrid Node-Edge Fault Diagnosis in Interconnection Networks under the HPMC\* Model**<br>
     Xueli Sun, **Shuangxiang Kan**<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup>, Weibei Fan, Jin Qi, Zhenjiang Dong, Jianxi Fan.<br>
     IEEE Transactions on Networking, 2026.
 
-5. **\[S&P'26, CCF-A\]** **PUFFERDOS: Efficient and Effective Attack String Generation for Regular Expression Denial of Service Vulnerabilities**<br>
+6. **\[S&P'26, CCF-A\]** **PUFFERDOS: Efficient and Effective Attack String Generation for Regular Expression Denial of Service Vulnerabilities**<br>
     Shangzhi Xu, Ziqi Ding, Xiao Cheng, Yuekang Li, Nan Sun, Benjamin Turnbull, **Shuangxiang Kan**, Siqi Ma.<br>
     IEEE Symposium on Security and Privacy (S&P), 2026.
 
-6. **\[TOSEM'25, CCF-A\]** **Spectre: Automated Aliasing Specifications Generation for Library APIs with Fuzzing**<br>
+7. **\[TOSEM'25, CCF-A\]** **Spectre: Automated Aliasing Specifications Generation for Library APIs with Fuzzing**<br>
     **Shuangxiang Kan**, Yuekang Li, Weigang He, Zhenchang Xing, Liming Zhu, and Yulei Sui.<br>
     ACM Transactions on Software Engineering and Methodology (TOSEM), 2025.
 
-7. **\[TC'25, CCF-A\]** **Multi-Component Fault Tolerance and Path Construction in Interconnection Networks**<br>
+8. **\[TC'25, CCF-A\]** **Multi-Component Fault Tolerance and Path Construction in Interconnection Networks**<br>
     Xueli Sun, **Shuangxiang Kan**<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup>, Jianxi Fan, Weibei Fan, Zhenjiang Dong.<br>
     IEEE Transactions on Computers (TC), 2025.
 
-8. **\[ICSE'25, CCF-A\]** **Interactive Cross-Language Pointer Analysis for Resolving Native Code in Java Programs**<br>
+9. **\[ICSE'25, CCF-A\]** **Interactive Cross-Language Pointer Analysis for Resolving Native Code in Java Programs**<br>
     Chenxi Zhang, Yufei Liang, Tian Tan, Chang Xu, **Shuangxiang Kan**, Yulei Sui, and Yue Li.<br>
     IEEE/ACM 47th International Conference on Software Engineering (ICSE), 2025.<br>
     <span class="paper-award">Distinguished Paper Award 🏆</span>
 
-9. **\[TSE'24, CCF-A\]** **Cross-Language Taint Analysis: Generating Caller-Sensitive Native Code Specification for Java**<br>
+10. **\[TSE'24, CCF-A\]** **Cross-Language Taint Analysis: Generating Caller-Sensitive Native Code Specification for Java**<br>
     **Shuangxiang Kan**, Yuhao Gao, Zexin Zhong, and Yulei Sui.<br>
     IEEE Transactions on Software Engineering (TSE), 2024.
 
-10. **\[TR'23\]** **Component Reliability of a Class of Regular Networks and Its Applications**<br>
+11. **\[TR'23\]** **Component Reliability of a Class of Regular Networks and Its Applications**<br>
     Xueli Sun, Jianxi Fan, **Shuangxiang Kan**, Weibei Fan, and Xiaohua Jia.<br>
     IEEE Transactions on Reliability (TR), 2023.
 
