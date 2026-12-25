@@ -9,7 +9,7 @@ redirect_from:
 
 I am currently a **Research Scientist** at the School of Computing and Information Systems, Singapore Management University (SMU), working with [Prof. Xiaofei Xie](https://xiaofeixie.bitbucket.io/). I obtained my Ph.D. from the University of New South Wales (UNSW Sydney) in 2025, supervised by [Prof. Yulei Sui](https://yuleisui.github.io/) and [Prof. Yuekang Li](https://thepatrickstar.github.io/). My research interests include **static program analysis**, **software testing**, **software security**, **cybersecurity**, and **AI4SE**.
 
-## 📝 Publications {#publications}
+## 📝 Selected Publications {#publications}
 
 <span class="publication-legend">(<sup class="author-note">#</sup> Equal contribution, &nbsp;<sup class="author-note">*</sup> Corresponding author)</span>
 
@@ -41,33 +41,17 @@ I am currently a **Research Scientist** at the School of Computing and Informati
     Xueli Sun, **Shuangxiang Kan**<sup class="author-note">\*</sup>, Jianxi Fan, Weibei Fan, Zhenjiang Dong.<br>
     IEEE Transactions on Computers (TC), 2025.
 
-8. **\[Neurocomputing'25\]** **Multimodal Large Language Models in Medical Research and Clinical Practice: Development, Applications, Challenges and Future**<br>
-    Pengjun Xu<sup class="author-note">\#</sup>, **Shuangxiang Kan**<sup class="author-note">\#</sup>, Jing Jin, Zhoujing Zhang, Yaxin Gu, Bo Zhang, YouLang Zhou.<br>
-    Neurocomputing, 2025.
-
-9. **\[ICSE'25, CCF-A\]** **Interactive Cross-Language Pointer Analysis for Resolving Native Code in Java Programs**<br>
+8. **\[ICSE'25, CCF-A\]** **Interactive Cross-Language Pointer Analysis for Resolving Native Code in Java Programs**<br>
     Chenxi Zhang, Yufei Liang, Tian Tan, Chang Xu, **Shuangxiang Kan**, Yulei Sui, and Yue Li.<br>
     IEEE/ACM 47th International Conference on Software Engineering (ICSE), 2025. **(Distinguished Paper Award 🏆)**
 
-10. **\[TSE'24, CCF-A\]** **Cross-Language Taint Analysis: Generating Caller-Sensitive Native Code Specification for Java**<br>
+9. **\[TSE'24, CCF-A\]** **Cross-Language Taint Analysis: Generating Caller-Sensitive Native Code Specification for Java**<br>
     **Shuangxiang Kan**, Yuhao Gao, Zexin Zhong, and Yulei Sui.<br>
     IEEE Transactions on Software Engineering (TSE), 2024.
 
-11. **\[TR'23\]** **Component Reliability of a Class of Regular Networks and Its Applications**<br>
+10. **\[TR'23\]** **Component Reliability of a Class of Regular Networks and Its Applications**<br>
     Xueli Sun, Jianxi Fan, **Shuangxiang Kan**, Weibei Fan, and Xiaohua Jia.<br>
     IEEE Transactions on Reliability (TR), 2023.
-
-12. **\[JIT'20\]** **Structure Fault-Tolerance of the Augmented Cube**<br>
-    **Shuangxiang Kan**, Jianxi Fan, Baolei Cheng, Xi Wang, Jingya Zhou.<br>
-    Journal of Internet Technology (JIT), 2020.
-
-13. **\[ICCSN'20\]** **The Communication Performance of BCDC Data Center Network**<br>
-    **Shuangxiang Kan**, Jianxi Fan, Baolei Cheng, Xi Wang.<br>
-    International Conference on Communication Software and Networks (ICCSN), 2020.
-
-14. **\[JIT'19\]** **The Constructive Algorithm of Vertex-Disjoint Paths in the Generalized Hypercube Under Restricted Connectivity**<br>
-    Guijuan Wang, Jianxi Fan, Yali Lv, Baolei Cheng, **Shuangxiang Kan**.<br>
-    Journal of Internet Technology (JIT), 2019.
 
 ## 💻 Teaching {#teaching}
 
