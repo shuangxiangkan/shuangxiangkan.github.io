@@ -11,10 +11,10 @@ I am currently a **Research Scientist** at the School of Computing and Informati
 
 ## 📝 Selected Publications {#publications}
 
-<span class="publication-legend">(<sup class="author-note">#</sup> Equal contribution, &nbsp;<sup class="author-note">*</sup> Corresponding author)</span>
+<span class="publication-legend">(<sup class="author-note">#</sup> Equal contribution, &nbsp;<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup> Corresponding author)</span>
 
 1. **\[ICSE'27, CCF-A\]** **Seed Patches to CodeQL Queries: Compositional Synthesis with Proof-of-Concept Validation**<br>
-    Weigang He<sup class="author-note">\#</sup>, Xiao Cheng<sup class="author-note">\#</sup>, **Shuangxiang Kan**<sup class="author-note">\*</sup>, Wei Li, Xingrui Yu, Ivor Tsang, Yulei Sui.<br>
+    Weigang He<sup class="author-note">\#</sup>, Xiao Cheng<sup class="author-note">\#</sup>, **Shuangxiang Kan**<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup>, Wei Li, Xingrui Yu, Ivor Tsang, Yulei Sui.<br>
     International Conference on Software Engineering (ICSE), 2027.
 
 2. **\[ICSE'26, CCF-A\]** **SpecGuru: Hierarchical LLM-Driven API Points-to Specification Generation with Self-Validation**<br>
@@ -26,7 +26,7 @@ I am currently a **Research Scientist** at the School of Computing and Informati
     Network and Distributed System Security Symposium (NDSS), 2026.
 
 4. **\[ToN'26, CCF-A\]** **A Graph Neural Network Approach for Hybrid Node-Edge Fault Diagnosis in Interconnection Networks under the HPMC\* Model**<br>
-    Xueli Sun, **Shuangxiang Kan**<sup class="author-note">\*</sup>, Weibei Fan, Jin Qi, Zhenjiang Dong, Jianxi Fan.<br>
+    Xueli Sun, **Shuangxiang Kan**<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup>, Weibei Fan, Jin Qi, Zhenjiang Dong, Jianxi Fan.<br>
     IEEE Transactions on Networking, 2026.
 
 5. **\[S&P'26, CCF-A\]** **PUFFERDOS: Efficient and Effective Attack String Generation for Regular Expression Denial of Service Vulnerabilities**<br>
@@ -38,7 +38,7 @@ I am currently a **Research Scientist** at the School of Computing and Informati
     ACM Transactions on Software Engineering and Methodology (TOSEM), 2025.
 
 7. **\[TC'25, CCF-A\]** **Multi-Component Fault Tolerance and Path Construction in Interconnection Networks**<br>
-    Xueli Sun, **Shuangxiang Kan**<sup class="author-note">\*</sup>, Jianxi Fan, Weibei Fan, Zhenjiang Dong.<br>
+    Xueli Sun, **Shuangxiang Kan**<sup class="author-note"><i class="fas fa-envelope" aria-hidden="true" title="Corresponding author"></i></sup>, Jianxi Fan, Weibei Fan, Zhenjiang Dong.<br>
     IEEE Transactions on Computers (TC), 2025.
 
 8. **\[ICSE'25, CCF-A\]** **Interactive Cross-Language Pointer Analysis for Resolving Native Code in Java Programs**<br>
