@@ -25,7 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Shuangxiang Kan (阚双祥)"
   pronouns         :
-  bio              : "Research Scientist<br>Singapore Management University"
+  bio              : '<strong class="author__title">Research Scientist</strong><br>Singapore Management University'
   location         : "Singapore"
   employer         : "Singapore Management University"
   uri              :
